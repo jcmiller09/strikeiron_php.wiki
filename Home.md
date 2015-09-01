@@ -1,0 +1,1 @@
+PHP (and other languages) example API integrations can be found at http://www.strikeiron.com/support/sample-code/
